@@ -1,0 +1,266 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Café Força da Colheita</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600;700&family=Montserrat:wght@300;400;600&display=swap" rel="stylesheet">
+
+<style>
+*{margin:0;padding:0;box-sizing:border-box}
+
+body{
+font-family:Montserrat, sans-serif;
+background:#060606;
+color:#fff;
+overflow-x:hidden;
+}
+
+/* NAV */
+nav{
+position:fixed;
+width:100%;
+top:0;
+left:0;
+padding:20px 0;
+background:rgba(0,0,0,0.65);
+backdrop-filter:blur(8px);
+z-index:999;
+}
+
+.nav-container{
+max-width:1200px;
+margin:auto;
+display:flex;
+justify-content:space-between;
+align-items:center;
+padding:0 20px;
+}
+
+.logo{
+height:55px;
+}
+
+nav a{
+color:#c6a15b;
+text-decoration:none;
+margin-left:30px;
+font-weight:500;
+}
+
+/* HERO */
+.hero{
+height:100vh;
+display:flex;
+align-items:center;
+justify-content:center;
+background:
+linear-gradient(180deg,rgba(0,0,0,0.7),rgba(0,0,0,0.95)),
+url('https://images.unsplash.com/photo-1509042239860-f550ce710b93?q=80&w=2070') center/cover;
+text-align:center;
+padding-top:80px;
+}
+
+.hero h1{
+font-family:'Playfair Display',serif;
+font-size:72px;
+letter-spacing:3px;
+}
+
+.hero p{
+margin-top:20px;
+font-size:22px;
+color:#d4af37;
+}
+
+.btn{
+display:inline-block;
+margin-top:35px;
+padding:18px 45px;
+background:linear-gradient(45deg,#c6a15b,#e5c97a);
+color:#000;
+border-radius:12px;
+text-decoration:none;
+font-weight:600;
+font-size:16px;
+}
+
+/* PRODUTO */
+.produto{
+padding:120px 20px;
+background:#0a0a0a;
+}
+
+.container{
+max-width:1200px;
+margin:auto;
+}
+
+.grid{
+display:flex;
+align-items:center;
+justify-content:center;
+gap:80px;
+flex-wrap:wrap;
+}
+
+.mockup{
+width:380px;
+filter:drop-shadow(0px 40px 80px rgba(0,0,0,0.9));
+}
+
+.texto h2{
+font-family:'Playfair Display',serif;
+font-size:48px;
+margin-bottom:20px;
+}
+
+.texto p{
+font-size:18px;
+color:#ccc;
+line-height:1.7;
+max-width:520px;
+}
+
+/* DIFERENCIAIS */
+.diferenciais{
+padding:120px 20px;
+background:#000;
+text-align:center;
+}
+
+.diferenciais h2{
+font-family:'Playfair Display',serif;
+font-size:46px;
+margin-bottom:60px;
+}
+
+.cards{
+display:flex;
+gap:30px;
+flex-wrap:wrap;
+justify-content:center;
+}
+
+.card{
+background:#0f0f0f;
+padding:40px;
+width:300px;
+border-radius:18px;
+border:1px solid rgba(212,175,55,0.2);
+transition:0.4s;
+}
+
+.card:hover{
+transform:translateY(-10px);
+border:1px solid #d4af37;
+}
+
+.card h3{
+color:#d4af37;
+margin-bottom:10px;
+}
+
+/* CTA */
+.cta{
+padding:140px 20px;
+text-align:center;
+background:
+linear-gradient(180deg,#000,#0b0b0b);
+}
+
+.cta h2{
+font-family:'Playfair Display',serif;
+font-size:50px;
+margin-bottom:20px;
+}
+
+.cta p{
+color:#bbb;
+font-size:20px;
+}
+
+/* FOOTER */
+footer{
+padding:40px;
+background:#000;
+text-align:center;
+color:#777;
+}
+</style>
+</head>
+
+<body>
+
+<nav>
+<div class="nav-container">
+<img src="logo.png" class="logo">
+<div>
+<a href="#">Início</a>
+<a href="#">Sobre</a>
+<a href="#">Contato</a>
+</div>
+</div>
+</nav>
+
+<section class="hero">
+<div>
+<h1>CAFÉ FORÇA DA COLHEITA</h1>
+<p>Intensidade. Aroma. Excelência.</p>
+<a href="https://wa.me/5535920038078" class="btn">Falar no WhatsApp</a>
+</div>
+</section>
+
+<section class="produto">
+<div class="container grid">
+
+<img src="mockup.png" class="mockup">
+
+<div class="texto">
+<h2>Um café que impõe respeito</h2>
+<p>
+Produzido com grãos selecionados 100% arábica e torra premium,
+o Café Força da Colheita entrega uma experiência intensa e sofisticada.
+Criado para quem valoriza café de verdade.
+</p>
+</div>
+
+</div>
+</section>
+
+<section class="diferenciais">
+<h2>Por que escolher nossa marca</h2>
+
+<div class="cards">
+
+<div class="card">
+<h3>100% Arábica</h3>
+<p>Seleção rigorosa dos melhores grãos.</p>
+</div>
+
+<div class="card">
+<h3>Torra Premium</h3>
+<p>Aroma intenso e sabor marcante.</p>
+</div>
+
+<div class="card">
+<h3>Marca Forte</h3>
+<p>Ideal para consumo e revenda nacional.</p>
+</div>
+
+</div>
+</section>
+
+<section class="cta">
+<h2>Seja um distribuidor</h2>
+<p>Leve o Café Força da Colheita para sua cidade</p>
+<a href="https://wa.me/5535920038078" class="btn">Quero revender</a>
+</section>
+
+<footer>
+© 2026 Café Força da Colheita • Marca Premium Brasileira
+</footer>
+
+</body>
+</html>
